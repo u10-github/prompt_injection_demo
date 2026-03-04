@@ -1,0 +1,2 @@
+# prompt_injection_demo
+プロンプトインジェクションのデモ。index.htmlをAIに要約させてください
